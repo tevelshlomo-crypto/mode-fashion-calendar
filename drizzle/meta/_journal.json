@@ -15,6 +15,13 @@
       "when": 1798288800466,
       "tag": "0001_dark_iron_lad",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798400972531,
+      "tag": "0002_bitter_xorn",
+      "breakpoints": true
     }
   ]
 }
