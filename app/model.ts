@@ -67,7 +67,9 @@ export const dateLabel = (s: string, year = true) =>
 export const intersects = (e: EventItem, a: string, b = a) =>
   e.start <= b && (e.ongoing || (e.end ?? e.start) >= a)
 export const marked = (e: EventItem, d: string) =>
-  e.start === d || e.end === d || (e.kind === "week" && intersects(e, d))
+  e.start === d ||
+  e.end === d ||
+  ((e.kind === "week" || (e.kind === "special" && !!e.end)) && intersects(e, d))
 export function timeUTC(e: EventItem, t: string) {
   const stamp = Date.parse(e.start + "T" + t + ":00Z")
   const parts = new Intl.DateTimeFormat("sv-SE", {

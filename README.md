@@ -4,6 +4,8 @@
 
 לוח אופנה בעברית עם תצוגות לפי מותג, תערוכות, שערי מגזינים באנגלית ובספרדית ואירועים מיוחדים. הלוח מציג שעה מקומית ושעון ישראל, מאפשר שמירה אישית, חיפוש, קישורים ישירים והוספה ליומן.
 
+[חדשות אופנה](https://mode-fashion-calendar.vastoak2048.chatgpt.site/news) מרכזת קישורים למקורות מקצועיים עם סינון לפי נושא. [שופינג](https://mode-fashion-calendar.vastoak2048.chatgpt.site/shopping) מאפשר לחפש פריט על סמך תמונה בעזרת Google Lens. הדפדפן מסיר מטא־נתונים ושולח את העותק ישירות לגוגל רק לאחר לחיצה על כפתור החיפוש.
+
 ## Local development
 
 Use Node.js 22.13 or newer and npm. In a fresh checkout run the following from the repository root.

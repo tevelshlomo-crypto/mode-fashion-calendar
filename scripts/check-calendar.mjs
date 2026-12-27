@@ -11,7 +11,7 @@ const { outputFiles } = await build({
   format: "esm",
   write: false,
 })
-const { seed, inWeek, photoTypes, eligible, intersects, timeUTC, ics, moveMonth, addDays } = await import(
+const { seed, inWeek, photoTypes, eligible, intersects, marked, timeUTC, ics, moveMonth, addDays } = await import(
   "data:text/javascript;base64," + Buffer.from(outputFiles[0].contents).toString("base64")
 )
 assert.equal(new Set(seed.map((x) => x.id)).size, seed.length)
@@ -88,3 +88,14 @@ for (const [id, minimum] of Object.entries({
     )
   assert.equal(new Set(lineup.map((e) => [e.start, e.time, e.title].join("|"))).size, lineup.length, id)
 }
+
+
+for (const id of ["met-gala", "coachella-2027-w1", "coachella-2027-w2", "amfar-cannes-2027"]) {
+  const event = seed.find((e) => e.id === id)
+  assert.equal(event?.kind, "special", id)
+  if (event.end) {
+    for (let day = event.start; day <= event.end; day = addDays(day, 1)) assert(marked(event, day), id)
+    assert(!marked(event, addDays(event.end, 1)), id)
+  }
+}
+assert.equal(seed.find((e) => e.id === "met-gala-2026")?.photo?.type, "photo")

@@ -38,6 +38,7 @@ import {
   nowInIsrael,
   timeUTC,
 } from "./model"
+import { SiteHeader } from "./site-header"
 import EventImage from "./event-image"
 import { download } from "./invite"
 
@@ -57,7 +58,15 @@ const aliases: Record<string, string> = {
   louis: "לואי ויטון",
   versace: "ורסאצה",
   armani: "ארמני",
-  met: "מט גאלה",
+  "met gala": "מט גאלה המט גאלה מטגאלה המטגאלה מט גלא המט גלא",
+  coachella: "קואצ׳לה קוצ׳לה קואצ׳ילה קואהצ׳לה",
+  amfar: "אמפאר",
+  "golden globes": "גלובוס הזהב",
+  oscars: "אוסקר האוסקר",
+  grammy: "גראמי הגראמי גרמי",
+  "vogue world": "ווג וורלד",
+  cannes: "קאן",
+  venice: "ונציה",
   saint: "סן לורן",
   paris: "פריז פריס",
   milan: "מילנו",
@@ -70,12 +79,40 @@ const aliases: Record<string, string> = {
   billboard: "בילבורד",
   bazaar: "הרפרס בזאר",
 }
+const specialFilters: Record<string, string[]> = {
+  גאלות: ["גאלה"],
+  "שטיח אדום ופרסים": ["שטיח אדום", "טקס פרסים"],
+  פסטיבלים: ["פסטיבל מוזיקה", "פסטיבל קולנוע"],
+  "ירידים וכנסים": ["יריד מקצועי", "יריד אמנות", "כנס"],
+  "חשיפות קולקציה": ["חשיפת קולקציה"],
+}
+const related: Record<string, [string, string][]> = {
+  "met-gala": [
+    ["extraordinary", "לתערוכת extraORDINARY"],
+    ["met-gala-2026", "לשטיח האדום של 2026"],
+  ],
+  extraordinary: [["met-gala", "לערב המט גאלה"]],
+  "coachella-2027-w1": [
+    ["coachella-2027-w2", "לסוף השבוע השני"],
+    ["coachella-2026-w1", "לאופנת הפסטיבל ב־2026"],
+  ],
+  "coachella-2027-w2": [
+    ["coachella-2027-w1", "לסוף השבוע הראשון"],
+    ["coachella-2026-w2", "לצילומי הבמה מ־2026"],
+  ],
+}
+const celebrityTags = new Set([
+  ...specialFilters["גאלות"],
+  ...specialFilters["שטיח אדום ופרסים"],
+  ...specialFilters["פסטיבלים"],
+])
 function match(e: Item, query: string) {
   const normalize = (s: string) =>
     s
       .toLowerCase()
       .normalize("NFD")
       .replace(/[\u0300-\u036f׳״'’]/g, "")
+      .replace(/[־–-]/g, " ")
   const extras = Object.entries(aliases)
     .filter(([k]) => e.title.toLowerCase().includes(k))
     .map(([, v]) => v)
@@ -88,6 +125,7 @@ function match(e: Item, query: string) {
       e.place,
       e.venue,
       e.tag,
+      e.kind === "special" && celebrityTags.has(e.tag || "") ? "אירועי מפורסמים המפורסמים סלבס" : "",
       e.issue,
       e.language === "en" ? "אנגלית" : e.language === "es" ? "ספרדית" : "",
       e.start,
@@ -371,7 +409,9 @@ function Details({
             e.source === e.vogue
               ? e.kind === "show"
                 ? "לסקירה ולתמונות ב־Vogue Runway"
-                : "לגלריית הקולקציה ב־Vogue Runway"
+                : e.tag === "חשיפת קולקציה"
+                  ? "לגלריית הקולקציה ב־Vogue Runway"
+                  : "לסיקור האירוע ב־Vogue"
               : e.issue
                 ? e.tag?.includes("חשיפת")
                   ? "לכתבת השער"
@@ -380,7 +420,9 @@ function Details({
                   ? "לוח התצוגות והפרטים"
                   : e.tag === "סיור בתערוכה"
                     ? "פרטי הסיור והזמנה"
-                    : "פרטים ומועדים באתר הרשמי",
+                    : e.kind === "special"
+                      ? "לפרטים ולמקור התאריך"
+                      : "פרטים ומועדים באתר הרשמי",
           )}
           {e.official !== e.source &&
             link(
@@ -398,6 +440,12 @@ function Details({
           {e.vogue &&
             e.vogue !== e.source &&
             link(e.vogue, e.kind === "show" ? "לסקירה ולתמונות ב־Vogue Runway" : "לסיקור ב־Vogue")}
+          {related[e.id]?.map(([id, title]) => (
+            <a key={id} className="resource" href={"#event=" + id}>
+              <span>{title}</span>
+              <ChevronLeft size={17} />
+            </a>
+          ))}
           {e.kind === "show" &&
             !e.vogue &&
             (e.archive
@@ -471,6 +519,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
   const month = mode === "upcoming" ? moveMonth(schedule?.start || today, 0) : selectedMonth
   const [kind, setKind] = useState<Category | "">("")
   const [brand, setBrand] = useState("")
+  const [special, setSpecial] = useState("")
   const [published, setPublished] = useState(false)
   const [place, setPlace] = useState("")
   const [favs, setFavs] = useState(saved)
@@ -486,6 +535,12 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
   const agenda = useRef<HTMLElement>(null)
   const searchRef = useRef<HTMLInputElement>(null)
   const bookmarked = events.filter((e) => favs.includes(e.id))
+  const highlights = [/^Met Gala /i, /^Coachella /i].flatMap((pattern) => {
+    const event = events.find(
+      (e) => e.kind === "special" && pattern.test(e.title) && (e.end || e.start) >= today,
+    )
+    return event ? [event] : []
+  })
   const brands = [
     "Rolling Stone",
     "ELLE",
@@ -506,6 +561,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
       (!kind || e.kind === kind) &&
       (!place || e.place === place) &&
       (!published || !!e.photo) &&
+      (!special || specialFilters[special].includes(e.tag || "")) &&
       (!brand || e.title.toLowerCase().replaceAll("'", "’").includes(brand.toLowerCase())),
   )
   const places = [
@@ -598,6 +654,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
     setKind(k)
     setScheduleId("")
     setBrand("")
+    setSpecial("")
     setPublished(false)
     setPlace("")
     setMode(next)
@@ -702,7 +759,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
     return (
       <>
         <button className={!kind && mode !== "saved" ? "active" : ""} onClick={() => reset()}>
-          לוח השנה
+          כל האירועים
         </button>
         <button className={schedule ? "active" : ""} onClick={() => setModal("weeks")}>
           לפי שבוע אופנה
@@ -783,23 +840,16 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
   }
   return (
     <>
-      <header className="wrap">
-        <button
-          className="logo"
-          aria-label="MODE עמוד הבית"
-          dir="ltr"
-          onClick={() => {
-            reset()
-            scrollTo(0, 0)
-          }}
-        >
-          MODE
-          <i />
-        </button>
+      <SiteHeader
+        page="/"
+        reset={() => {
+          reset()
+          scrollTo(0, 0)
+        }}
+      >
         <button className="icon mobilemenu" aria-label="תפריט" onClick={() => setModal("menu")}>
           <Menu />
         </button>
-        <nav aria-label="קטגוריות">{nav()}</nav>
         <div className="tools">
           <button className="icon" aria-label="חיפוש" onClick={openSearch}>
             <Search size={23} />
@@ -814,7 +864,10 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
             <span>שמורים{bookmarked.length ? " (" + bookmarked.length + ")" : ""}</span>
           </button>
         </div>
-      </header>
+      </SiteHeader>
+      <nav className="calendarNav" aria-label="קטגוריות">
+        {nav()}
+      </nav>
       <div className="hero">
         <div className="wrap">
           <div className="kicker" dir="ltr">
@@ -824,6 +877,24 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
           <p>תצוגות, מגזינים ותערוכות מרחבי העולם</p>
         </div>
       </div>
+      {highlights.length > 0 && (
+        <div className="wrap highlights">
+          <strong>אירועים בולטים</strong>
+          {highlights.map((e) => (
+            <button key={e.id} onClick={() => open(listItem(e))}>
+              <bdi dir="ltr">{e.title.replace(/ · Weekend [12]$/, "")}</bdi>
+              <span>
+                {dateLabel(e.start, false)}
+                {e.title.includes("Weekend") ? " · סופ״ש " + e.title.slice(-1) : ""}
+              </span>
+            </button>
+          ))}
+          <button className="goSpecial" onClick={() => reset("special")}>
+            לכל המיוחדים
+            <ChevronLeft size={16} />
+          </button>
+        </div>
+      )}
       <main ref={main} className="wrap">
         <aside>
           <DatePanel
@@ -909,6 +980,22 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
                   כל התצוגות
                 </button>
               )}
+            </div>
+          )}
+          {kind === "special" && (
+            <div className="editions" role="group" aria-label="סוג האירוע">
+              {["", ...Object.keys(specialFilters)].map((name) => (
+                <button
+                  key={name}
+                  aria-pressed={special === name}
+                  onClick={() => {
+                    setSpecial(name)
+                    setLimit(10)
+                  }}
+                >
+                  {name || "הכול"}
+                </button>
+              ))}
             </div>
           )}
           {kind === "magazine" && (
@@ -1063,7 +1150,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
         </Dialog>
       )}
       {modal === "details" && entry && (
-        <Dialog label={entry.event.title} close={close}>
+        <Dialog key={entry.event.id} label={entry.event.title} close={close}>
           <Details
             event={entry.event}
             date={entry.date}
@@ -1111,6 +1198,7 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
                   setScheduleId("")
                   setKind(draft.kind)
                   setBrand("")
+                  setSpecial("")
                   setPublished(false)
                   setPlace(draft.place)
                   setLimit(10)
@@ -1144,8 +1232,11 @@ export default function Calendar({ schedules, initial, date, saved, synced, upda
               {(query
                 ? searchItems
                 : [
-                    ...searchItems.filter((e) => e.date >= today && !e.active).slice(0, 4),
-                    ...searchItems.filter((e) => e.active).slice(0, 3),
+                    ...highlights.map((e) => listItem(e)),
+                    ...searchItems
+                      .filter((e) => e.date >= today && !e.active && !highlights.includes(e.event))
+                      .slice(0, 4),
+                    ...searchItems.filter((e) => e.active && !highlights.includes(e.event)).slice(0, 3),
                   ]
               ).map((r) => (
                 <button key={r.event.id} onClick={() => open(r)}>

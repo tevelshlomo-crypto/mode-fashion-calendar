@@ -19,6 +19,48 @@
     }
   },
   {
+    "id": "coachella-2026-w1",
+    "title": "Coachella 2026 · Weekend 1",
+    "kind": "special",
+    "start": "2026-04-10",
+    "place": "אינדיו, קליפורניה",
+    "venue": "Empire Polo Club",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.coachella.com/getting-here/?id=1447",
+    "official": "https://www.coachella.com/",
+    "description": "סוף השבוע הראשון של קואצ׳לה. בסיקור של ווג אפשר לראות איך לבשו באי הפסטיבל פריטי וינטג׳, תחרה וג׳ינס בחום של אינדיו.",
+    "end": "2026-04-12",
+    "photo": {
+      "file": "/media/spotlight-co26.webp",
+      "url": "https://assets.vogue.com/photos/69e11c1587d928e45a2c234a/16:9/w_1280,c_limit/BGUS_3545507_001%20(1)-1.jpg",
+      "page": "https://www.vogue.com/article/coachella-street-style-scene-boho-chic",
+      "type": "photo",
+      "credit": "Backgrid · Vogue"
+    },
+    "vogue": "https://www.vogue.com/article/coachella-street-style-scene-boho-chic"
+  },
+  {
+    "id": "coachella-2026-w2",
+    "title": "Coachella 2026 · Weekend 2",
+    "kind": "special",
+    "start": "2026-04-17",
+    "place": "אינדיו, קליפורניה",
+    "venue": "Empire Polo Club",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.coachella.com/getting-here/?id=1447",
+    "official": "https://www.coachella.com/",
+    "description": "סוף השבוע השני של קואצ׳לה. יומן ההופעה של הולי האמברסטון בווג מתעד את בגדי הבמה ואת ההכנות מאחורי הקלעים.",
+    "end": "2026-04-19",
+    "photo": {
+      "file": "/media/spotlight-co26b.webp",
+      "url": "https://assets.vogue.com/photos/69e5fb897e2a47cb31fc2d15/16:9/w_1280,c_limit/HH%20-%204.17.26%20%20@deaniechen-2.jpg",
+      "page": "https://www.vogue.com/slideshow/holly-humberstone-coachella-2026-diary",
+      "type": "photo",
+      "credit": "Deanie Chen · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/holly-humberstone-coachella-2026-diary"
+  },
+  {
     "id": "gucci-storia",
     "kind": "exhibition",
     "title": "Gucci Storia",
@@ -39,6 +81,26 @@
     }
   },
   {
+    "id": "met-gala-2026",
+    "title": "Met Gala 2026",
+    "kind": "special",
+    "start": "2026-05-04",
+    "place": "ניו יורק, ארה״ב",
+    "venue": "The Metropolitan Museum of Art · Fifth Avenue",
+    "tag": "גאלה",
+    "source": "https://www.metmuseum.org/press-releases/costume-institute-spring-2026",
+    "official": "https://www.metmuseum.org/",
+    "description": "המט גאלה של 2026 חגג את תערוכת Costume Art. האורחים פירשו את קוד הלבוש Fashion Is Art על מדרגות המוזיאון. בגלריה של ווג אפשר לעבור בין הופעות השטיח האדום.",
+    "photo": {
+      "file": "/media/spotlight-m26red.webp",
+      "url": "https://assets.vogue.com/photos/69f944e4d3920bc0f1e59746/16:9/w_1280,c_limit/2274551577",
+      "page": "https://www.vogue.com/slideshow/met-gala-2026-red-carpet-celebrity-arrivals-live",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/met-gala-2026-red-carpet-celebrity-arrivals-live"
+  },
+  {
     "id": "costume-art",
     "kind": "exhibition",
     "title": "Costume Art",
@@ -57,6 +119,49 @@
       "url": "https://assets.vogue.com/photos/69d6736b3dbb5b2e6f14744d/master/w_2560%2Cc_limit/260218_EJG-Vogue_06_0271_R5.jpg",
       "page": "https://www.vogue.com/article/metropolitan-museum-of-art-costume-art-exhibition"
     }
+  },
+  {
+    "id": "cannes-film-2026",
+    "title": "Cannes Film Festival 2026",
+    "kind": "special",
+    "start": "2026-05-12",
+    "place": "קאן, צרפת",
+    "venue": "Palais des Festivals",
+    "tag": "פסטיבל קולנוע",
+    "source": "https://www.festival-cannes.com/catalogueofficiel/",
+    "official": "https://www.festival-cannes.com/en/",
+    "description": "פסטיבל קאן ה־79. גלריית השטיח האדום של ווג מרכזת את הופעות הבכורה של הכוכבים על מדרגות ארמון הפסטיבלים.",
+    "end": "2026-05-23",
+    "photo": {
+      "file": "/media/spotlight-can26.webp",
+      "url": "https://assets.vogue.com/photos/6a1307b0890bcfbaeaee2455/16:9/w_1280,c_limit/2277854801.jpg",
+      "page": "https://www.vogue.com/slideshow/2026-cannes-film-festival-red-carpet-looks",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/2026-cannes-film-festival-red-carpet-looks"
+  },
+  {
+    "id": "emmys-2026",
+    "title": "Emmy Awards 2026",
+    "kind": "special",
+    "start": "2026-09-14",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Peacock Theater",
+    "tag": "שטיח אדום",
+    "source": "https://www.televisionacademy.com/watch/",
+    "official": "https://www.televisionacademy.com/",
+    "description": "טקס פרסי האמי ה־78 לטלוויזיה האמריקאית. השעה מציינת את תחילת שידור הטקס. בגלריה של ווג מופיעים הלוקים של המועמדים והאורחים.",
+    "time": "17:00",
+    "zone": "America/Los_Angeles",
+    "photo": {
+      "file": "/media/spotlight-emmy26.webp",
+      "url": "https://assets.vogue.com/photos/6aa88058a565658f309e5b9b/16:9/w_1280,c_limit/2294833472",
+      "page": "https://www.vogue.com/slideshow/2026-emmys-red-carpet",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/2026-emmys-red-carpet"
   },
   {
     "id": "dolls",
@@ -97,6 +202,26 @@
       "url": "https://assets.vogue.com/photos/6ab294d0cdca9880a4d5a346/master/w_768,c_limit/00001-prada-spring-2027-ready-to-wear-credit-gorunway.jpg",
       "page": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/prada"
     }
+  },
+  {
+    "id": "vogue-world-2026",
+    "title": "Vogue World Milano 2026",
+    "kind": "special",
+    "start": "2026-09-22",
+    "place": "מילנו, איטליה",
+    "venue": "Galleria Vittorio Emanuele II",
+    "tag": "אירוע אופנה",
+    "source": "https://www.vogue.com/slideshow/best-dressed-stars-vogue-world-2026-milano",
+    "official": "https://www.vogue.com/",
+    "description": "אירוע ווג במילנו חיבר אופנה איטלקית, הופעות חיות וצילומי רחוב. ווג בחר את הופעות הלבוש הבולטות של האורחים.",
+    "photo": {
+      "file": "/media/spotlight-vw26.webp",
+      "url": "https://assets.vogue.com/photos/6ab2cfbce138a384cae3cb17/16:9/w_1280,c_limit/The%20Best%20Dressed%20Stars%20From%20Vogu5e%20World%202026%20Milano.jpg",
+      "page": "https://www.vogue.com/slideshow/best-dressed-stars-vogue-world-2026-milano",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/best-dressed-stars-vogue-world-2026-milano"
   },
   {
     "id": "spring-2027-ready-to-wear-fendi",
@@ -221,6 +346,26 @@
       "url": "https://assets.vogue.com/photos/6ab9226dbbfacfc239f3d076/master/w_768,c_limit/00001-bottega-veneta-spring-2027-ready-to-wear-credit-gorunway.jpg",
       "page": "https://www.vogue.com/fashion-shows/spring-2027-ready-to-wear/bottega-veneta"
     }
+  },
+  {
+    "id": "vmas-2026",
+    "title": "MTV Video Music Awards 2026",
+    "kind": "special",
+    "start": "2026-09-27",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Peacock Theater",
+    "tag": "שטיח אדום",
+    "source": "https://www.vogue.com/slideshow/2026-mtv-vmas-red-carpet-fashion",
+    "official": "https://www.mtv.com/",
+    "description": "טקס פרסי הקליפים של MTV. סיקור השטיח האדום מציג את בחירות הלבוש של המוזיקאים והאורחים.",
+    "photo": {
+      "file": "/media/spotlight-vma26.webp",
+      "url": "https://assets.vogue.com/photos/6ab9a50791be8c26ee998d40/16:9/w_1280,c_limit/GettyImages-2297455077-1.jpg",
+      "page": "https://www.vogue.com/slideshow/2026-mtv-vmas-red-carpet-fashion",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/2026-mtv-vmas-red-carpet-fashion"
   },
   {
     "id": "spring-2027-ready-to-wear-christian-dior",
@@ -452,6 +597,26 @@
     "zone": "Europe/Paris"
   },
   {
+    "id": "academy-museum-gala-2026",
+    "title": "Academy Museum Gala 2026",
+    "kind": "special",
+    "start": "2026-10-17",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Academy Museum of Motion Pictures",
+    "tag": "גאלה",
+    "source": "https://www.academymuseum.org/press-release/academy-museum-gala-2026-honorees",
+    "official": "https://www.academymuseum.org/",
+    "description": "ערב ההתרמה השנתי למוזיאון האקדמיה לקולנוע. בגלריית ווג אפשר לראות את הכוכבים, המעצבים והאורחים שהגיעו לגאלה.",
+    "photo": {
+      "file": "/media/spotlight-ac26.webp",
+      "url": "https://assets.vogue.com/photos/6ad4a0668dfe2ccb142beb66/16:9/w_1280,c_limit/2300771511.jpg",
+      "page": "https://www.vogue.com/slideshow/academy-museum-gala-2026",
+      "type": "photo",
+      "credit": "Stefanie Keenan / Oscars / Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/academy-museum-gala-2026"
+  },
+  {
     "id": "billboard-ar-2026-11",
     "kind": "magazine",
     "title": "Billboard Argentina",
@@ -472,6 +637,26 @@
       "page": "https://billboard.ar/revista/"
     },
     "tag": "חשיפת שער"
+  },
+  {
+    "id": "cfda-awards-2026",
+    "title": "CFDA Fashion Awards 2026",
+    "kind": "special",
+    "start": "2026-11-02",
+    "place": "ניו יורק, ארה״ב",
+    "venue": "American Museum of Natural History",
+    "tag": "טקס פרסים",
+    "source": "https://cfda.com/events/cfda-fashion-awards/2026/",
+    "official": "https://cfda.com/",
+    "description": "ערב הפרסים של מועצת מעצבי האופנה האמריקאית. הגלריה של ווג מתעדת את המעצבים ואת הכוכבים שלבשו את הדגמים שלהם.",
+    "photo": {
+      "file": "/media/spotlight-cfda26.webp",
+      "url": "https://assets.vogue.com/photos/6ae94e0f04e621432df2c488/16:9/w_1280,c_limit/2303212492",
+      "page": "https://www.vogue.com/slideshow/cfda-awards-2026-see-all-the-fashion-from-the-red-carpet",
+      "type": "photo",
+      "credit": "Getty Images · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/cfda-awards-2026-see-all-the-fashion-from-the-red-carpet"
   },
   {
     "id": "elle-us-2026-11-03",
@@ -552,6 +737,26 @@
     }
   },
   {
+    "id": "lacma-gala-2026",
+    "title": "LACMA Art + Film Gala 2026",
+    "kind": "special",
+    "start": "2026-11-07",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Los Angeles County Museum of Art",
+    "tag": "גאלה",
+    "source": "https://www.lacma.org/artandfilmgala",
+    "official": "https://www.lacma.org/",
+    "description": "גאלת האמנות והקולנוע של מוזיאון מחוז לוס אנג׳לס בשיתוף גוצ׳י. צילומי האנטר אברמס מתעדים את הערב מתוך המוזיאון.",
+    "photo": {
+      "file": "/media/spotlight-lac26.webp",
+      "url": "https://assets.vogue.com/photos/6af0be1042677ec3fa18f60b/16:9/w_1280,c_limit/20261107-ART-FILM-GALA-HA-498.jpg",
+      "page": "https://www.vogue.com/slideshow/lama-art-film-gala-gucci-2026",
+      "type": "photo",
+      "credit": "Hunter Abrams · Vogue"
+    },
+    "vogue": "https://www.vogue.com/slideshow/lama-art-film-gala-gucci-2026"
+  },
+  {
     "id": "elle-us-2026-11-10",
     "kind": "magazine",
     "title": "ELLE US",
@@ -592,6 +797,24 @@
       "credit": "Jesus Soto · Rolling Stone en Español",
       "url": "https://es.rollingstone.com/wp-content/uploads/2026/11/RS061_PORTADA-scaled.jpg",
       "page": "https://es.rollingstone.com/revistas/macarena-garcia/"
+    }
+  },
+  {
+    "id": "gq-moty-2026",
+    "title": "GQ Men of the Year Party 2026",
+    "kind": "special",
+    "start": "2026-11-12",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "tag": "שטיח אדום",
+    "source": "https://www.gq.com/gallery/gq-men-of-the-year-2026-party-red-carpet-arrivals-photos",
+    "official": "https://www.gq.com/",
+    "description": "מסיבת אנשי השנה של GQ בלוס אנג׳לס. גלריית המגזין מציגה את האורחים ואת בחירות הלבוש שלהם בכניסה לאירוע.",
+    "photo": {
+      "file": "/media/spotlight-gq26.webp",
+      "url": "https://media.gq.com/photos/6af68df26a492e07856bfe8c/16:9/w_1280,c_limit/Red-Carpet-Arrivals-Lede.jpg",
+      "page": "https://www.gq.com/gallery/gq-men-of-the-year-2026-party-red-carpet-arrivals-photos",
+      "type": "photo",
+      "credit": "GQ"
     }
   },
   {
@@ -1219,6 +1442,48 @@
     }
   },
   {
+    "id": "critics-choice-2027",
+    "title": "Critics Choice Awards 2027",
+    "kind": "special",
+    "start": "2027-01-03",
+    "place": "סנטה מוניקה, קליפורניה",
+    "venue": "Barker Hangar",
+    "tag": "שטיח אדום",
+    "source": "https://www.criticschoice.com/32nd-annual-critics-choice-awards-to-be-held-on-sunday-january-3-2027-at-the-barker-hangar/",
+    "official": "https://www.criticschoice.com/",
+    "description": "השטיח האדום של טקס פרסי המבקרים ה־32 פותח את עונת הפרסים של ינואר. השעות מתייחסות לשידור החי של הטקס בערוצי E! ו־USA Network.",
+    "time": "16:00",
+    "until": "19:00",
+    "zone": "America/Los_Angeles",
+    "photo": {
+      "file": "/media/spotlight-critic.webp",
+      "url": "https://www.criticschoice.com/wp-content/uploads/2026/06/32-critics-choice-awards-lg.jpg",
+      "page": "https://www.criticschoice.com/32nd-annual-critics-choice-awards-to-be-held-on-sunday-january-3-2027-at-the-barker-hangar/",
+      "type": "art",
+      "credit": "Critics Choice Association"
+    }
+  },
+  {
+    "id": "golden-eve-2027",
+    "title": "Golden Eve 2027",
+    "kind": "special",
+    "start": "2027-01-05",
+    "place": "ארה״ב · שידור טלוויזיה",
+    "tag": "טקס פרסים",
+    "source": "https://goldenglobes.com/articles/golden-globes-announces-golden-eve-presenters-and-special-appearances-including-al-pacino-carol-burnett-octavia-spencer-samuel-l-jackson-and-more/",
+    "official": "https://goldenglobes.com/",
+    "description": "ערב הוקרה למליסה מקארתי ולסילבסטר סטאלון לקראת גלובוס הזהב. זהו מועד השידור ב־CBS בחוף המזרחי. גם בחוף המערבי השידור מתחיל ב־20:00 לפי השעון המקומי.",
+    "time": "20:00",
+    "zone": "America/New_York",
+    "photo": {
+      "file": "/media/spotlight-gold.webp",
+      "url": "https://goldenglobes.com/wp-content/uploads/2026/12/GE27_Presenters-16x9-1.jpg",
+      "page": "https://goldenglobes.com/articles/golden-globes-announces-golden-eve-presenters-and-special-appearances-including-al-pacino-carol-burnett-octavia-spencer-samuel-l-jackson-and-more/",
+      "type": "art",
+      "credit": "Golden Globes"
+    }
+  },
+  {
     "id": "elle-uk-2027-01-05",
     "kind": "magazine",
     "title": "ELLE UK",
@@ -1245,18 +1510,46 @@
     "tentative": true
   },
   {
+    "id": "palm-springs-awards-2027",
+    "title": "Palm Springs International Film Awards 2027",
+    "kind": "special",
+    "start": "2027-01-07",
+    "place": "פאלם ספרינגס, קליפורניה",
+    "venue": "Palm Springs Convention Center",
+    "tag": "גאלה",
+    "source": "https://psfilmfest.org/film-awards/event-details",
+    "official": "https://www.psfilmfest.org/",
+    "description": "ערב פרסי הקולנוע בפאלם ספרינגס. הדלתות נפתחות ב־16:30, קבלת הפנים מתחילה ב־17:00 וארוחת הערב וטקס הפרסים ב־18:15.",
+    "time": "18:15",
+    "until": "21:30",
+    "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "palm-springs-film-2027",
+    "title": "Palm Springs International Film Festival 2027",
+    "kind": "special",
+    "start": "2027-01-08",
+    "place": "פאלם ספרינגס, קליפורניה",
+    "tag": "פסטיבל קולנוע",
+    "source": "https://www.psfilmfest.org/news/palm-springs-international-film-festival-announces-2027-dates",
+    "official": "https://www.psfilmfest.org/",
+    "description": "הקרנות הפסטיבל מתחילות בערב הפתיחה שאחרי טקס הפרסים ונמשכות עד להקרנות הנבחרות ביום האחרון.",
+    "end": "2027-01-18"
+  },
+  {
     "id": "golden-globes-2027",
     "start": "2027-01-10",
     "kind": "special",
     "title": "Golden Globes 2027",
     "place": "בוורלי הילס, ארה״ב",
     "tag": "שטיח אדום",
-    "description": "טקס גלובוס הזהב ה־84 בהנחיית ניקי גלייזר. השעה המוצגת היא תחילת הטקס. לפניו יגיעו המועמדים לשטיח האדום.",
-    "source": "https://goldenglobes.com/articles/the-84th-annual-golden-globes-timetable-eligibility-rules-and-campaign-guidelines-announced/",
+    "description": "טקס גלובוס הזהב ה־84 בהנחיית ניקי גלייזר. השעות מציינות את השידור החי ב־CBS וב־Paramount+ לפי שעון החוף המערבי. השטיח האדום ייערך לפני הטקס.",
+    "source": "https://goldenglobes.com/articles/golden-globes-announces-golden-eve-presenters-and-special-appearances-including-al-pacino-carol-burnett-octavia-spencer-samuel-l-jackson-and-more/",
     "official": "https://goldenglobes.com/",
-    "time": "17:00",
+    "time": "16:30",
     "zone": "America/Los_Angeles",
-    "venue": "The Beverly Hilton"
+    "venue": "The Beverly Hilton",
+    "until": "19:30"
   },
   {
     "id": "pitti",
@@ -2821,6 +3114,25 @@
     "tag": "תצוגת גברים"
   },
   {
+    "id": "sundance-2027",
+    "title": "Sundance Film Festival 2027",
+    "kind": "special",
+    "start": "2027-01-21",
+    "place": "בולדר, קולורדו",
+    "tag": "פסטיבל קולנוע",
+    "source": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+    "official": "https://festival.sundance.org/",
+    "description": "פסטיבל סאנדנס עובר לבולדר. ברחבי העיר יתקיימו הקרנות בכורה, שיחות עם יוצרים ומפגשים עם צוותי הסרטים.",
+    "end": "2027-01-31",
+    "photo": {
+      "file": "/media/spotlight-sundance.webp",
+      "url": "https://www.sundance.org/wp-content/uploads/2026/02/2027-Sundance-Film-Festival-Dates-Venues-Header1.jpg",
+      "page": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+      "type": "art",
+      "credit": "Sundance Institute"
+    }
+  },
+  {
     "id": "toteme-2027-01-22",
     "kind": "show",
     "title": "TOTEME",
@@ -3918,6 +4230,20 @@
     "description": "תצוגת אופנה של sample030 בברלין לעונת סתיו–חורף 2027/28. שם התצוגה הוא BACKYARD. הכניסה בהזמנה בלבד."
   },
   {
+    "id": "lump-x-2027-01-29",
+    "kind": "show",
+    "title": "LÜMP-X",
+    "place": "ברלין, גרמניה",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "14:00",
+    "zone": "Europe/Berlin",
+    "description": "תצוגת LÜMP-X לעונת סתיו–חורף 2027/28 בברלין, העוסקת במפגש בין זהות מזרח־אירופית לתרבות חיי הלילה של העיר. לוח שבוע האופנה עדיין מוגדר מוקדם וזמני.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://lump-x.com/",
+    "tag": "תצוגת אופנה"
+  },
+  {
     "id": "marie-louise-muller-2027-01-29",
     "kind": "show",
     "title": "MARIE-LOUISE MÜLLER",
@@ -3930,6 +4256,21 @@
     "time": "15:00",
     "tentative": true,
     "description": "תצוגת אופנה של MARIE-LOUISE MÜLLER בברלין לעונת סתיו–חורף 2027/28. פרטי ההרשמה והגישה מופיעים בלוח הרשמי של ברלין."
+  },
+  {
+    "id": "hannah-zundel-2027-01-29",
+    "kind": "show",
+    "title": "Hannah Zundel",
+    "place": "ברלין, גרמניה",
+    "venue": "Berlin-Kreuzberg",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "15:00",
+    "zone": "Europe/Berlin",
+    "description": "פרזנטציית המסלול Grid & Cloud של Hannah Zundel לעונת סתיו–חורף 2027/28, ולאחריה קבלת פנים ופתיחת אולם התצוגה. לוח שבוע האופנה עדיין זמני.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://han-z.com/",
+    "tag": "פרזנטציית מסלול"
   },
   {
     "id": "b-a-r-e-berlin-2027-01-29",
@@ -3946,6 +4287,37 @@
     "description": "תצוגת בוגרים של b.a.r.e. Berlin בברלין לעונת סתיו–חורף 2027/28. התערוכה והכניסה לחלל מתחילות ב־15:00."
   },
   {
+    "id": "fabian-kis-juhasz-2027-01-29",
+    "kind": "show",
+    "title": "Fabian Kis-Juhasz — Unfit Vessel",
+    "place": "ברלין, גרמניה",
+    "venue": "Frontrose",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "16:00",
+    "until": "21:00",
+    "zone": "Europe/Berlin",
+    "description": "Fabian Kis-Juhasz מציגה את קולקציית Unfit Vessel לסתיו–חורף 2027/28 כמיצב עם חמש בובות מפרקיות בגודל אנושי הלובשות מראות מן הקולקציה. מופע חי נוסף טרם הוכרז.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://fabiankisjuhasz.com/",
+    "tag": "מיצב קולקציה"
+  },
+  {
+    "id": "anne-bernecker-2027-01-29",
+    "kind": "show",
+    "title": "Anne Bernecker — Two Artists, One DNA",
+    "place": "ברלין, גרמניה",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "16:00",
+    "until": "19:00",
+    "zone": "Europe/Berlin",
+    "description": "פרזנטציית סלון של קולקציית הקוטור האיטי AW27 מאת Anne Bernecker, בתוך תערוכה משותפת עם האמנית Cordelia Jungkunz Bernecker. האירוע כולל גם פתיחת פופ־אפ.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://www.annebernecker.co.uk/",
+    "tag": "פרזנטציית סלון"
+  },
+  {
     "id": "selva-huygens-2027-01-29",
     "kind": "show",
     "title": "SELVA HUYGENS",
@@ -3959,6 +4331,37 @@
     "tentative": true,
     "description": "תצוגת אופנה של SELVA HUYGENS בברלין לעונת סתיו–חורף 2027/28. פרטי ההרשמה והגישה מופיעים בלוח הרשמי של ברלין.",
     "archive": "https://www.vogue.com/fashion-shows/designer/selva-huygens"
+  },
+  {
+    "id": "veehana-diogo-da-cruz-2027-01-29",
+    "kind": "show",
+    "title": "VEEHANA x Diogo da Cruz — SPINDLE",
+    "place": "ברלין, גרמניה",
+    "venue": "Gentil",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "17:00",
+    "until": "21:00",
+    "zone": "Europe/Berlin",
+    "description": "פתיחה רכה לפרזנטציית SPINDLE, המחברת סריגים מפורקים של VEEHANA עם פסלים וחומרים ניסיוניים של Diogo da Cruz. אולם התצוגה ממשיך לפעול גם בימים הבאים.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://veehana.pt/",
+    "tag": "פרזנטציה"
+  },
+  {
+    "id": "haus-linsenhoff-2027-01-29",
+    "kind": "show",
+    "title": "Haus Linsenhoff — IRRE / RATIONAL",
+    "place": "ברלין, גרמניה",
+    "venue": "Archivio Conz",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "17:30",
+    "zone": "Europe/Berlin",
+    "description": "תצוגה ומופע של Haus Linsenhoff המציגים 15 מראות קוטור פיסוליים בהשראת דאדא בתוך ארכיון האמנות Archivio Conz. הכניסה בהזמנה אישית בלבד.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://hauslinsenhoff.com/",
+    "tag": "תצוגת קוטור"
   },
   {
     "id": "kolya-bogatyrev-2027-01-29",
@@ -3988,6 +4391,21 @@
     "tentative": true,
     "description": "תצוגת אופנה של BARRAGÁN בברלין לעונת סתיו–חורף 2027/28. פרטי ההרשמה והגישה מופיעים בלוח הרשמי של ברלין.",
     "archive": "https://www.vogue.com/fashion-shows/designer/barragan"
+  },
+  {
+    "id": "samuel-gaertner-2027-01-29",
+    "kind": "show",
+    "title": "Samuel Gärtner",
+    "place": "ברלין, גרמניה",
+    "venue": "Madame Tussauds Berlin",
+    "start": "2027-01-29",
+    "tentative": true,
+    "time": "21:30",
+    "zone": "Europe/Berlin",
+    "description": "Samuel Gärtner מציג את קולקציית AW27 במפגש בין פאר היסטורי לתרבות המחתרת של ברלין, ולאחר ההצגה יתקיימו מוזיקה ומשקאות. הכניסה לפי הזמנה.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://www.samuel-gaertner.de/",
+    "tag": "הצגת קולקציה"
   },
   {
     "id": "berlin",
@@ -4059,6 +4477,21 @@
     "archive": "https://www.vogue.com/fashion-shows/designer/rebekka-ruetz"
   },
   {
+    "id": "ken-hagen-2027-01-30",
+    "kind": "show",
+    "title": "Ken Hagen — AW27 Studio Presentation",
+    "place": "ברלין, גרמניה",
+    "start": "2027-01-30",
+    "tentative": true,
+    "time": "14:00",
+    "until": "19:00",
+    "zone": "Europe/Berlin",
+    "description": "Ken Hagen מציג את קולקציית AW27 ואת הקמפיין החדש בחלל סטודיו המשלב אופנה, אמנות ותקליטים. השעות 14:00–16:00 מיועדות לאנשי מקצוע ומ־16:00 האירוע פתוח לקהל בהרשמה.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://ken-hagen.com/",
+    "tag": "פרזנטציית סטודיו"
+  },
+  {
     "id": "maximilian-gedra-2027-01-30",
     "kind": "show",
     "title": "MAXIMILIAN GEDRA",
@@ -4128,6 +4561,20 @@
     "tentative": true,
     "description": "תצוגת אופנה של ANDREJ GRONAU בברלין לעונת סתיו–חורף 2027/28. פרטי ההרשמה והגישה מופיעים בלוח הרשמי של ברלין.",
     "archive": "https://www.vogue.com/fashion-shows/designer/andrej-gronau"
+  },
+  {
+    "id": "damur-2027-01-30",
+    "kind": "show",
+    "title": "#DAMUR — Out of Order",
+    "place": "ברלין, גרמניה",
+    "start": "2027-01-30",
+    "tentative": true,
+    "time": "20:00",
+    "zone": "Europe/Berlin",
+    "description": "תצוגת AW27 של #DAMUR בשם Out of Order מציגה את קולקציית FREAK CONTROL כחוויית מסלול בתוך אירוע טכנו. הרשמת עיתונות וצלמים פתוחה מראש.",
+    "source": "https://damur.fashion/aw27bfw-press-rsvp",
+    "official": "https://damur.fashion/",
+    "tag": "תצוגת מסלול"
   },
   {
     "id": "future",
@@ -4280,6 +4727,20 @@
     "time": "11:00",
     "tentative": true,
     "description": "תצוגת אופנה של PLAID - À- PORTER בברלין לעונת סתיו–חורף 2027/28. פרטי ההרשמה והגישה מופיעים בלוח הרשמי של ברלין."
+  },
+  {
+    "id": "stay-away-from-evil-2027-02-01",
+    "kind": "show",
+    "title": "STAY AWAY FROM EVIL — Wonderland",
+    "place": "ברלין, גרמניה",
+    "start": "2027-02-01",
+    "tentative": true,
+    "time": "17:00",
+    "zone": "Europe/Berlin",
+    "description": "STAY AWAY FROM EVIL מציג את Wonderland, קולקציית מסלול בעבודת יד לעונת סתיו–חורף 2027/28 מאת Marcel Schiendzielorz. ההשתתפות דורשת הרשמה.",
+    "source": "https://fashionweek.berlin/en/official-schedule.html",
+    "official": "https://www.stayawayfromevil.com/",
+    "tag": "פרזנטציית מסלול"
   },
   {
     "id": "madomorpho-2027-02-01",
@@ -4730,6 +5191,69 @@
     "archive": "https://www.vogue.com/fashion-shows/designer/nicklas-skovgaard"
   },
   {
+    "id": "recording-academy-honors-2027",
+    "title": "Recording Academy Honors 2027",
+    "kind": "special",
+    "start": "2027-02-04",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "tag": "גאלה",
+    "source": "https://www.grammy.com/news/2027-recording-academy-honors-erykah-badu-jermaine-dupri-grammy-week/",
+    "official": "https://www.grammy.com/",
+    "description": "ערב ההוקרה החמישי של Black Music Collective בשבוע הגראמי. אריקה באדו וג׳רמיין דופרי יקבלו את פרס Black Music Icon.",
+    "photo": {
+      "file": "/media/spotlight-music.webp",
+      "url": "https://media.grammy.net/uploads/2026/12/Erykah_Badu_Jermaine_Dupri_Recording_Academy_Honors_2027_grammys_week_Black_Music_Collective_bmc_announcement_RA_Honors_Honorees_Editorial_1644x925.jpg",
+      "page": "https://www.grammy.com/news/2027-recording-academy-honors-erykah-badu-jermaine-dupri-grammy-week/",
+      "type": "art",
+      "credit": "Recording Academy"
+    }
+  },
+  {
+    "id": "musicares-2027",
+    "title": "MusiCares Persons of the Year 2027",
+    "kind": "special",
+    "start": "2027-02-05",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Peacock Theater",
+    "tag": "גאלה",
+    "source": "https://www.grammy.com/news/u2-musicares-2027-persons-of-the-year-honorees-announced/",
+    "official": "https://www.musicares.org/",
+    "description": "גאלת ההתרמה של MusiCares בשבוע הגראמי תוקדש ללהקת U2 ולפעילותה המוזיקלית וההומניטרית לאורך חמישה עשורים.",
+    "photo": {
+      "file": "/media/spotlight-grammys.webp",
+      "url": "https://media.grammy.net/uploads/2026/09/u2_musicares_persons_of_the_year_2027_Stories_Hero_1644x925_PY27.png",
+      "page": "https://www.grammy.com/news/u2-musicares-2027-persons-of-the-year-honorees-announced/",
+      "type": "art",
+      "credit": "MusiCares · Recording Academy"
+    }
+  },
+  {
+    "id": "pre-grammy-gala-2027",
+    "title": "Pre-Grammy Gala 2027",
+    "kind": "special",
+    "start": "2027-02-06",
+    "place": "בוורלי הילס, ארה״ב",
+    "venue": "The Beverly Hilton",
+    "tag": "גאלה",
+    "source": "https://www.grammy.com/news/2027-grammys-week-pre-grammy-gala-clive-davis-recording-academy-announcement/",
+    "official": "https://www.grammy.com/",
+    "description": "גאלת האקדמיה להקלטות נערכת ערב הגראמי במלון בוורלי הילטון. הערב יוקדש לזכרו של קלייב דייוויס."
+  },
+  {
+    "id": "grammy-premiere-2027",
+    "title": "Grammy Premiere Ceremony 2027",
+    "kind": "special",
+    "start": "2027-02-07",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Peacock Theater",
+    "tag": "טקס פרסים",
+    "source": "https://www.grammy.com/news/2027-recording-academy-honors-erykah-badu-jermaine-dupri-grammy-week/",
+    "official": "https://www.grammy.com/",
+    "description": "הטקס המקדים של פרסי הגראמי ייערך בתיאטרון פיקוק. הטקס המרכזי יתחיל באותו יום ב־16:00 באולם הסמוך.",
+    "time": "11:30",
+    "zone": "America/Los_Angeles"
+  },
+  {
     "id": "grammy-awards-2027",
     "start": "2027-02-07",
     "kind": "special",
@@ -4737,7 +5261,7 @@
     "place": "לוס אנג׳לס, ארה״ב",
     "tag": "שטיח אדום",
     "description": "טקס הגראמי ה־69. אמני השנה יגיעו לשטיח האדום לפני תחילת השידור ברשת ABC ובשירותי דיסני והולו. השעה המוצגת היא שעת השידור של הטקס.",
-    "source": "https://www.grammy.com/news/how-to-watch-2027-grammys/",
+    "source": "https://www.grammy.com/news/2027-recording-academy-honors-erykah-badu-jermaine-dupri-grammy-week/",
     "official": "https://www.grammy.com/",
     "time": "16:00",
     "zone": "America/Los_Angeles",
@@ -4753,6 +5277,18 @@
     "source": "https://cfda.com/news/the-february-2027-official-nyfw-schedule-application-is-open/",
     "official": "https://cfda.com/",
     "end": "2027-02-16"
+  },
+  {
+    "id": "berlinale-2027",
+    "title": "Berlinale 2027",
+    "kind": "special",
+    "start": "2027-02-10",
+    "place": "ברלין, גרמניה",
+    "tag": "פסטיבל קולנוע",
+    "source": "https://www.berlinale.de/en/dates.html",
+    "official": "https://www.berlinale.de/en/",
+    "description": "פסטיבל הקולנוע הבינלאומי של ברלין במהדורתו ה־77, עם בכורות על השטיח האדום ותחרות על פרסי דוב הזהב ודוב הכסף.",
+    "end": "2027-02-21"
   },
   {
     "id": "elle-uk-2027-02-11",
@@ -5437,6 +5973,30 @@
     "description": "Ten C בלוח פברואר של מועצת האופנה הבריטית לעונת סתיו–חורף 2027/28. הכניסה בהזמנה בלבד. היום פורסם בלוח הראשוני, ושעת ההתחלה תתווסף כשתפורסם."
   },
   {
+    "id": "amfar-palm-2027",
+    "title": "amfAR Palm Beach 2027",
+    "kind": "special",
+    "start": "2027-02-20",
+    "place": "פאלם ביץ׳, פלורידה",
+    "venue": "Residence of Marianne and Bill Powers",
+    "tag": "גאלה",
+    "source": "https://www.amfar.org/special-event/amfar-palm-beach-2027/",
+    "official": "https://www.amfar.org/",
+    "description": "ערב ההתרמה השישי של amfAR בפאלם ביץ׳, בשיתוף בית התכשיטים Graff. ההכנסות תומכות במחקר האיידס."
+  },
+  {
+    "id": "naacp-image-2027",
+    "title": "NAACP Image Awards 2027",
+    "kind": "special",
+    "start": "2027-02-20",
+    "place": "פסדינה, קליפורניה",
+    "venue": "Pasadena Civic Auditorium",
+    "tag": "שטיח אדום",
+    "source": "https://naacpimageawards.net/press-releases/naacp-bet-announce-58th-naacp-image-awards-to-return-live-to-bet-and-cbs-on-saturday-february-20-2027/",
+    "official": "https://naacpimageawards.net/",
+    "description": "טקס פרסי האימג׳ ה־58 יחגוג הישגים בקולנוע, בטלוויזיה ובמוזיקה. מועד השידור ב־BET וב־CBS הוא 20:00 הן בשעון החוף המזרחי והן בשעון החוף המערבי."
+  },
+  {
     "id": "bafta-2027",
     "start": "2027-02-21",
     "kind": "special",
@@ -5721,6 +6281,57 @@
     "description": "גיליון אופנת האביב של ווג האמריקאי יוצא במהדורה מודפסת ודיגיטלית. התאריך הוא מועד ההפצה בדוכנים לפי לוח ההוצאה של קונדה נאסט."
   },
   {
+    "id": "frieze-la-2027",
+    "title": "Frieze Los Angeles 2027",
+    "kind": "special",
+    "start": "2027-02-25",
+    "place": "סנטה מוניקה, קליפורניה",
+    "venue": "Santa Monica Airport",
+    "tag": "יריד אמנות",
+    "source": "https://www.frieze.com/fairs/frieze-los-angeles/visitor-information/faqs",
+    "official": "https://www.frieze.com/",
+    "description": "יריד האמנות בלוס אנג׳לס מפגיש אמנים, אספנים ומעצבים. ב־25 בפברואר הכניסה למוזמנים בלבד. בימים הבאים חלות שעות כניסה שונות לפי סוג הכרטיס.",
+    "end": "2027-02-28"
+  },
+  {
+    "id": "costume-designers-2027",
+    "title": "Costume Designers Guild Awards 2027",
+    "kind": "special",
+    "start": "2027-02-26",
+    "place": "בוורלי הילס, ארה״ב",
+    "venue": "The Wallis",
+    "tag": "טקס פרסים",
+    "source": "https://costumedesignersguild.com/awards-information-29th/",
+    "official": "https://costumedesignersguild.com/",
+    "description": "פרסי גילדת מעצבי התלבושות. בטקס ה־29 יוכרזו הזוכים בתשע קטגוריות של עיצוב תלבושות לקולנוע, לטלוויזיה וליצירות קצרות ואיור תלבושות."
+  },
+  {
+    "id": "brits-2027",
+    "title": "BRIT Awards 2027",
+    "kind": "special",
+    "start": "2027-02-27",
+    "place": "מנצ׳סטר, בריטניה",
+    "venue": "Co-op Live",
+    "tag": "שטיח אדום",
+    "source": "https://www.brits.co.uk/news/2027/the-brit-awards-reveals-2027-date/",
+    "official": "https://www.brits.co.uk/",
+    "description": "השטיח האדום וטקס פרסי המוזיקה הבריטית חוזרים למנצ׳סטר לשנה שנייה. הטקס ישודר ב־ITV1 וב־ITVX."
+  },
+  {
+    "id": "actor-awards-2027",
+    "title": "Actor Awards 2027 · SAG-AFTRA",
+    "kind": "special",
+    "start": "2027-02-28",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Shrine Auditorium & Expo Hall",
+    "tag": "שטיח אדום",
+    "source": "https://www.actorawards.org/media/news/releases/keke-palmer-host-33rd-annual-actor-awards-presented-sag-aftra",
+    "official": "https://www.actorawards.org/",
+    "description": "פרסי גילדת השחקנים, שנקראו בעבר SAG Awards. קיקי פאלמר תנחה את הטקס ה־33, שישודר בשידור חי בנטפליקס. השעה מציינת את תחילת השידור.",
+    "time": "17:00",
+    "zone": "America/Los_Angeles"
+  },
+  {
     "id": "pfw-women-03-01",
     "kind": "week",
     "title": "Paris Fashion Week",
@@ -5730,6 +6341,18 @@
     "source": "https://www.fhcm.paris/en/upcoming-seasons-and-previous-editions",
     "official": "https://www.fhcm.paris/",
     "end": "2027-03-09"
+  },
+  {
+    "id": "spirit-awards-2027",
+    "title": "Film Independent Spirit Awards 2027",
+    "kind": "special",
+    "start": "2027-03-06",
+    "place": "לוס אנג׳לס, ארה״ב",
+    "venue": "Hollywood Palladium",
+    "tag": "שטיח אדום",
+    "source": "https://www.filmindependent.org/spirit-awards/event-details/",
+    "official": "https://www.filmindependent.org/",
+    "description": "טקס הפרסים של הקולנוע העצמאי האמריקאי יתקיים בהוליווד פלדיום לקראת האוסקר."
   },
   {
     "id": "cosmopolitan-uk-2027-03-10",
@@ -5770,6 +6393,25 @@
     "venue": "Dolby Theatre",
     "time": "16:00",
     "zone": "America/Los_Angeles"
+  },
+  {
+    "id": "ejaf-2027",
+    "title": "Elton John Oscar Party 2027",
+    "kind": "special",
+    "start": "2027-03-14",
+    "place": "מערב הוליווד, קליפורניה",
+    "venue": "West Hollywood Park",
+    "tag": "גאלה",
+    "source": "https://www.eltonjohnaidsfoundation.org/event/2027-academy-awards-viewing-party/",
+    "official": "https://www.eltonjohnaidsfoundation.org/",
+    "description": "מסיבת הצפייה השנתית באוסקר של קרן אלטון ג׳ון מארחת כוכבים בערב התרמה במערב הוליווד. זהו אירוע נפרד מהטקס בתיאטרון דולבי.",
+    "photo": {
+      "file": "/media/spotlight-elton.webp",
+      "url": "https://www.eltonjohnaidsfoundation.org/wp-content/uploads/2026/09/STD2027_Header-3-scaled.jpg",
+      "page": "https://www.eltonjohnaidsfoundation.org/event/2027-academy-awards-viewing-party/",
+      "type": "art",
+      "credit": "Elton John AIDS Foundation"
+    }
   },
   {
     "id": "madrid",
@@ -5818,6 +6460,18 @@
     "source": "https://www.hearstmagazines.co.uk/delivery-dates",
     "official": "https://www.harpersbazaar.com/uk/",
     "tentative": true
+  },
+  {
+    "id": "art-basel-hk-2027",
+    "title": "Art Basel Hong Kong 2027",
+    "kind": "special",
+    "start": "2027-03-25",
+    "place": "הונג קונג",
+    "tag": "יריד אמנות",
+    "source": "https://www.artbasel.com/hong-kong",
+    "official": "https://www.artbasel.com/",
+    "description": "המהדורה האסייתית של ארט באזל. שלושת ימי היריד מפגישים גלריות, אמנים ואספנים מהונג קונג ומהעולם.",
+    "end": "2027-03-27"
   },
   {
     "id": "westwood",
@@ -5887,6 +6541,26 @@
     "tag": "טקס פרסים"
   },
   {
+    "id": "coachella-2027-w1",
+    "title": "Coachella 2027 · Weekend 1",
+    "kind": "special",
+    "start": "2027-04-09",
+    "place": "אינדיו, קליפורניה",
+    "venue": "Empire Polo Club",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.coachella.com/festival-info",
+    "official": "https://www.coachella.com/",
+    "description": "סוף השבוע הראשון של קואצ׳לה בעמק המדבר של קליפורניה. דואה ליפה תוביל את יום שישי, טיים אימפלה את שבת ו־SZA את יום ראשון. גם מדונה מופיעה בכרזה. שערי המתחם צפויים להיפתח בסביבות 13:00 בכל יום. שעות ההופעות המדויקות טרם פורסמו.",
+    "end": "2027-04-11",
+    "photo": {
+      "file": "/media/spotlight-coachella.webp",
+      "url": "https://aegwebprod.blob.core.windows.net/content/coachella-2027/coachella-2027-poster.jpg",
+      "page": "https://www.coachella.com/",
+      "type": "art",
+      "credit": "Goldenvoice · Coachella 2027"
+    }
+  },
+  {
     "id": "barcelona",
     "kind": "week",
     "title": "Barcelona Bridal Fashion Week",
@@ -5910,6 +6584,26 @@
     "source": "https://www.hearstmagazines.co.uk/delivery-dates",
     "official": "https://www.elle.com/uk/",
     "tentative": true
+  },
+  {
+    "id": "coachella-2027-w2",
+    "title": "Coachella 2027 · Weekend 2",
+    "kind": "special",
+    "start": "2027-04-16",
+    "place": "אינדיו, קליפורניה",
+    "venue": "Empire Polo Club",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.coachella.com/festival-info",
+    "official": "https://www.coachella.com/",
+    "description": "סוף השבוע השני של קואצ׳לה בעמק המדבר של קליפורניה. דואה ליפה תוביל את יום שישי, טיים אימפלה את שבת ו־SZA את יום ראשון. גם מדונה מופיעה בכרזה. שערי המתחם צפויים להיפתח בסביבות 13:00 בכל יום. שעות ההופעות המדויקות טרם פורסמו.",
+    "end": "2027-04-18",
+    "photo": {
+      "file": "/media/spotlight-coachella.webp",
+      "url": "https://aegwebprod.blob.core.windows.net/content/coachella-2027/coachella-2027-poster.jpg",
+      "page": "https://www.coachella.com/",
+      "type": "art",
+      "credit": "Goldenvoice · Coachella 2027"
+    }
   },
   {
     "id": "esquire-uk-2027-04-21",
@@ -5949,6 +6643,26 @@
     "archive": "https://www.vogue.com/fashion-shows/designer/pucci"
   },
   {
+    "id": "stagecoach-2027",
+    "title": "Stagecoach Festival 2027",
+    "kind": "special",
+    "start": "2027-04-23",
+    "place": "אינדיו, קליפורניה",
+    "venue": "Empire Polo Club",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.stagecoachfestival.com/buy-now/",
+    "official": "https://www.stagecoachfestival.com/",
+    "description": "פסטיבל הקאנטרי נערך במתחם של קואצ׳לה בסוף השבוע שאחריו. בין המופיעים הראשיים ריילי גרין, זאק טופ וגארת׳ ברוקס.",
+    "end": "2027-04-25",
+    "photo": {
+      "file": "/media/spotlight-stage.webp",
+      "url": "https://aegwebprod.blob.core.windows.net/content/stagecoach/2027/2027-Stagecoach-Lineup-4x5.jpg",
+      "page": "https://www.stagecoachfestival.com/",
+      "type": "art",
+      "credit": "Goldenvoice · Stagecoach 2027"
+    }
+  },
+  {
     "id": "british-vogue-2027-04-27",
     "kind": "magazine",
     "title": "British Vogue",
@@ -5973,12 +6687,24 @@
     "description": "גיליון ספיישל המט של ווג האמריקאי יוצא במהדורה מודפסת ודיגיטלית. התאריך הוא מועד ההפצה בדוכנים לפי לוח ההוצאה של קונדה נאסט."
   },
   {
+    "id": "kentucky-derby-2027",
+    "title": "Kentucky Derby 2027",
+    "kind": "special",
+    "start": "2027-05-01",
+    "place": "לואיוויל, קנטקי",
+    "venue": "Churchill Downs",
+    "tag": "אירוע אופנה וספורט",
+    "source": "https://www.kentuckyderby.com/FAQ/",
+    "official": "https://www.kentuckyderby.com/",
+    "description": "מרוץ הדרבי ה־153 מפורסם גם במסורת הכובעים והלבוש החגיגי ביציעים. הזינוק מתוכנן לסביבות 18:57 לפי שעון החוף המזרחי."
+  },
+  {
     "id": "met-gala",
     "kind": "special",
     "title": "Met Gala 2027",
     "start": "2027-05-03",
     "place": "ניו יורק, ארה״ב",
-    "description": "ערב הגאלה השנתי של מכון התלבושות במוזיאון המטרופוליטן. קוד הלבוש הוא Simply Extraordinary. הכניסה בהזמנה בלבד.",
+    "description": "המט גאלה בניו יורק יוקדש לתערוכה extraORDINARY במכון התלבושות של מוזיאון המטרופוליטן. יושבי ראש הערב הם מרגו רובי, ג׳ייקוב אלורדי, אודרה מקדונלד, מג׳יק ג׳ונסון ואנה וינטור. קוד הלבוש הוא Simply Extraordinary. הכניסה בהזמנה בלבד וההכנסות מיועדות למכון התלבושות.",
     "source": "https://www.metmuseum.org/press-releases/extraordinary",
     "official": "https://www.metmuseum.org/",
     "venue": "The Metropolitan Museum of Art · Fifth Avenue",
@@ -5998,7 +6724,7 @@
     "title": "extraORDINARY",
     "start": "2027-05-09",
     "place": "ניו יורק, ארה״ב",
-    "description": "תערוכת מכון התלבושות של המטרופוליטן בוחנת כיצד אופנה הופכת את בגדי היומיום ליצירות יוצאות דופן.",
+    "description": "התערוכה השנתית של מכון התלבושות במוזיאון המטרופוליטן, במרכז המט גאלה של 2027. התערוכה בוחנת איך מעצבים הופכים בגדים וחומרים יומיומיים ליצירות יוצאות דופן. הפתיחה לקהל הרחב ב־9 במאי, לאחר ימי הצצה לחברי המוזיאון.",
     "source": "https://www.metmuseum.org/press-releases/extraordinary",
     "official": "https://www.metmuseum.org/",
     "venue": "The Metropolitan Museum of Art · Fifth Avenue",
@@ -6013,16 +6739,39 @@
     }
   },
   {
+    "id": "bafta-tv-2027",
+    "title": "BAFTA Television Awards 2027",
+    "kind": "special",
+    "start": "2027-05-09",
+    "place": "בריטניה",
+    "tag": "שטיח אדום",
+    "source": "https://www.bafta.org/awards/television-rules/",
+    "official": "https://www.bafta.org/",
+    "description": "טקס פרסי הטלוויזיה של האקדמיה הבריטית. בנפרד מטקס הקולנוע בפברואר, האירוע במאי מוקדש ליוצרי הטלוויזיה ולכוכביה."
+  },
+  {
     "id": "cannes-film-2027",
     "start": "2027-05-11",
     "kind": "special",
     "title": "Festival de Cannes 2027",
     "place": "קאן, צרפת",
-    "tag": "שטיח אדום",
+    "tag": "פסטיבל קולנוע",
     "description": "המהדורה ה־80 של פסטיבל קאן. השטיח האדום מתקיים לאורך הפסטיבל בבכורות ובטקסים.",
-    "source": "https://www.festival-cannes.com/en/2026/submission-for-films-for-the-2027-official-selection-is-now-open/",
+    "source": "https://www.festival-cannes.com/en/",
     "official": "https://www.festival-cannes.com/",
     "end": "2027-05-22"
+  },
+  {
+    "id": "acm-2027",
+    "title": "Academy of Country Music Awards 2027",
+    "kind": "special",
+    "start": "2027-05-16",
+    "place": "לאס וגאס, נבדה",
+    "venue": "MGM Grand Garden Arena",
+    "tag": "שטיח אדום",
+    "source": "https://www.acmcountry.com/news/ticket-on-sale-announced-for-62nd-academy-of-country-music-awards",
+    "official": "https://www.acmcountry.com/",
+    "description": "השטיח האדום וטקס פרסי האקדמיה למוזיקת קאנטרי במהדורה ה־62 יתקיימו בלאס וגאס."
   },
   {
     "id": "resort-05-17",
@@ -6047,6 +6796,18 @@
     "source": "https://www.hearstmagazines.co.uk/delivery-dates",
     "official": "https://www.elle.com/uk/",
     "tentative": true
+  },
+  {
+    "id": "amfar-cannes-2027",
+    "title": "amfAR Gala Cannes 2027",
+    "kind": "special",
+    "start": "2027-05-20",
+    "place": "קאפ ד׳אנטיב, צרפת",
+    "venue": "Hôtel du Cap-Eden-Roc",
+    "tag": "גאלה",
+    "source": "https://www.amfar.org/special-event/amfar-gala-cannes-2027/",
+    "official": "https://www.amfar.org/",
+    "description": "ערב הגאלה של amfAR בריביירה הצרפתית יתקיים בזמן פסטיבל קאן. כוכבי הקולנוע ועולם האופנה מתכנסים לגיוס כספים למחקר האיידס. מידע על כרטיסים בעמוד האירוע."
   },
   {
     "id": "british-vogue-2027-05-25",
@@ -6235,6 +6996,19 @@
     "description": "גיליון קיץ של ווג האמריקאי יוצא במהדורה מודפסת ודיגיטלית. התאריך הוא מועד ההפצה בדוכנים לפי לוח ההוצאה של קונדה נאסט."
   },
   {
+    "id": "glastonbury-2027",
+    "title": "Glastonbury Festival 2027",
+    "kind": "special",
+    "start": "2027-06-23",
+    "place": "סומרסט, בריטניה",
+    "venue": "Worthy Farm",
+    "tag": "פסטיבל מוזיקה",
+    "source": "https://www.glastonburyfestivals.co.uk/info/",
+    "official": "https://www.glastonburyfestivals.co.uk/",
+    "description": "חמישה ימי מוזיקה ואמנויות בגלסטונברי. לצד ההופעות, הפסטיבל מוכר גם באופנת השטח הבריטית, במגפי הגומי ובמעילי הגשם.",
+    "end": "2027-06-27"
+  },
+  {
     "id": "elle-uk-2027-06-24",
     "kind": "magazine",
     "title": "ELLE UK",
@@ -6416,6 +7190,19 @@
     "official": "https://www.gq-magazine.co.uk/",
     "issue": "ספטמבר 2027",
     "language": "en"
+  },
+  {
+    "id": "venice-film-2027",
+    "title": "Venice Film Festival 2027",
+    "kind": "special",
+    "start": "2027-09-01",
+    "place": "ונציה, איטליה",
+    "venue": "Lido di Venezia",
+    "tag": "פסטיבל קולנוע",
+    "source": "https://www.labiennale.org/en/cinema/2027",
+    "official": "https://www.labiennale.org/",
+    "description": "המהדורה ה־84 של פסטיבל הקולנוע בוונציה. הקרנות בכורה על השטיח האדום בלידו ותחרות על פרס אריה הזהב.",
+    "end": "2027-09-11"
   },
   {
     "id": "nyfw-ss",

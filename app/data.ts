@@ -6,7 +6,7 @@ import { eligible, byTime, type EventItem } from "./model"
 
 export async function events() {
   const result = new Map<string, EventItem>(seed.map((e) => [e.id, e]))
-  let updated = "2026-12-26T12:30:00.000Z"
+  let updated = "2026-12-27T19:30:00.000Z"
   const editionDate = updated
   for (const edit of await getDb().select().from(changes).all()) {
     if (edit.payload && result.has(edit.id) && edit.updated < editionDate) continue
